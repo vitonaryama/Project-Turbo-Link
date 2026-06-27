@@ -95,9 +95,9 @@ Setelah import SQL dan update password, gunakan akun berikut:
 
 | Role      | Email                      | Password  |
 |-----------|----------------------------|-----------|
-| Admin     | admin@turbolink.com        | password  |
-| Pelanggan | customer@turbolink.com     | password  |
-| Teknisi   | tech@turbolink.com         | password  |
+| Admin     | admin@turbolink.com        | 123456  |
+| Pelanggan | customer@turbolink.com     | 123456  |
+| Teknisi   | tech@turbolink.com         | 123456  |
 
 ---
 
